@@ -1,31 +1,16 @@
-body{
-    background-color: rgb(176, 233, 199);
-   }
-   button {
-    width: 13%;
-    padding: 4px;
-    background-color: #00ff9d;
-    border: none;
-    border-radius: 100px;
-    cursor: pointer;
-    transition: background-color 0.5s;
-   }
-   #h1{
-    color: rgb(15, 118, 84);
-    
-}
-#div1{
-    background-color: rgb(185, 249, 249);
-    width: 1500px;
-    
-}
-#div2{
-    background-color: rgb(185, 249, 249);
-    width: 600px;
-    height: 330px;
-    border-radius: 23px;
-    border-color: black;
-   }
-   p{
-    color: #045838;
+.activities-hero { background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=85'); }
+.activities-section { padding-bottom: 110px; }
+.activity-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.activity-card { overflow: hidden; background: var(--cream); }
+.activity-card img { width: 100%; height: 280px; object-fit: cover; transition: transform .45s ease; }
+.activity-card:hover img { transform: scale(1.035); }
+.activity-card-copy { padding: 24px 27px 28px; }
+.card-kicker { color: var(--accent); font-size: 9px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+.activity-card h3, .restaurant-card h3 { margin: 7px 0 9px; color: var(--forest); font-family: var(--serif); font-size: 25px; font-weight: 500; }
+.activity-card-copy p, .restaurant-card-copy p { margin-bottom: 0; color: var(--muted); font-size: 12px; }
+
+@media (max-width: 620px) {
+    .activity-grid { grid-template-columns: 1fr; gap: 16px; }
+    .activity-card img { height: 230px; }
+    .activities-section { padding-bottom: 75px; }
 }
